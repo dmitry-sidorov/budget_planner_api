@@ -2,8 +2,8 @@ import Config
 
 # Configure your database
 config :budget_planner_api, BudgetPlannerApi.Repo,
-  username: "postgres",
-  password: "postgres",
+  username: "budget_planner_api",
+  password: "budget_planner_api",
   hostname: "localhost",
   database: "budget_planner_api_dev",
   stacktrace: true,
